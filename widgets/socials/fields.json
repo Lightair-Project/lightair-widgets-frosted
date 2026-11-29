@@ -1,0 +1,82 @@
+{
+ "handles": {
+  "type": "textfield",
+  "label": "Handles (one per line)",
+  "value": "nightowl.plays\nnightowl.live\n@nightowl",
+  "group": "Socials"
+ },
+ "label": {
+  "type": "text",
+  "label": "Label",
+  "value": "Socials",
+  "group": "Socials"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Socials"
+ },
+ "tint": {
+  "type": "colorpicker",
+  "label": "Glass tint",
+  "value": "#0C101E",
+  "group": "Look"
+ },
+ "blur": {
+  "type": "slider",
+  "label": "Blur strength",
+  "value": 24,
+  "min": 0,
+  "max": 48,
+  "step": 1,
+  "group": "Look"
+ },
+ "panelOpacity": {
+  "type": "slider",
+  "label": "Panel opacity",
+  "value": 55,
+  "min": 20,
+  "max": 90,
+  "step": 1,
+  "group": "Look"
+ },
+ "edgeGlow": {
+  "type": "slider",
+  "label": "Edge glow",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#6FE3FF",
+  "group": "Look"
+ },
+ "accentTo": {
+  "type": "colorpicker",
+  "label": "Accent end",
+  "value": "#8B7BFF",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

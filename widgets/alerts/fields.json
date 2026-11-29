@@ -1,0 +1,213 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Follow",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Subscribe",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Label",
+  "value": "Redeem",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "tint": {
+  "type": "colorpicker",
+  "label": "Glass tint",
+  "value": "#0C101E",
+  "group": "Look"
+ },
+ "blur": {
+  "type": "slider",
+  "label": "Blur strength",
+  "value": 24,
+  "min": 0,
+  "max": 48,
+  "step": 1,
+  "group": "Look"
+ },
+ "panelOpacity": {
+  "type": "slider",
+  "label": "Panel opacity",
+  "value": 55,
+  "min": 20,
+  "max": 90,
+  "step": 1,
+  "group": "Look"
+ },
+ "edgeGlow": {
+  "type": "slider",
+  "label": "Edge glow",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#6FE3FF",
+  "group": "Look"
+ },
+ "accentTo": {
+  "type": "colorpicker",
+  "label": "Accent end",
+  "value": "#8B7BFF",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

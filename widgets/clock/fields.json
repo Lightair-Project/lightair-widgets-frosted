@@ -1,0 +1,95 @@
+{
+ "format": {
+  "type": "dropdown",
+  "label": "Time format",
+  "value": "24",
+  "options": {
+   "24": "24-hour (21:47)",
+   "12": "12-hour (9:47 PM)"
+  },
+  "group": "Clock"
+ },
+ "showSeconds": {
+  "type": "checkbox",
+  "label": "Show seconds",
+  "value": false,
+  "group": "Clock"
+ },
+ "showDate": {
+  "type": "checkbox",
+  "label": "Show date",
+  "value": true,
+  "group": "Clock"
+ },
+ "dateStyle": {
+  "type": "dropdown",
+  "label": "Date style",
+  "value": "long",
+  "options": {
+   "long": "Saturday 28 November",
+   "short": "Sat 28 Nov",
+   "numeric": "28/11/2026"
+  },
+  "group": "Clock"
+ },
+ "tint": {
+  "type": "colorpicker",
+  "label": "Glass tint",
+  "value": "#0C101E",
+  "group": "Look"
+ },
+ "blur": {
+  "type": "slider",
+  "label": "Blur strength",
+  "value": 24,
+  "min": 0,
+  "max": 48,
+  "step": 1,
+  "group": "Look"
+ },
+ "panelOpacity": {
+  "type": "slider",
+  "label": "Panel opacity",
+  "value": 55,
+  "min": 20,
+  "max": 90,
+  "step": 1,
+  "group": "Look"
+ },
+ "edgeGlow": {
+  "type": "slider",
+  "label": "Edge glow",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#6FE3FF",
+  "group": "Look"
+ },
+ "accentTo": {
+  "type": "colorpicker",
+  "label": "Accent end",
+  "value": "#8B7BFF",
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
